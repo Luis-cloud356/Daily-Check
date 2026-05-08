@@ -1,0 +1,19 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-05-06T18:04:18.930Z",
+  "__export_source": "backend-aula",
+  "resources": [
+    {
+      "_id": "wrk_backend",
+      "_type": "workspace",
+      "name": "Backend Aula"
+    },
+    {
+      "_id": "fld_ckeckin",
+      "_type": "request_group",
+      "parentId": "wrk_backend",
+      "name": "ckeckin"
+    }
+  ]
+}

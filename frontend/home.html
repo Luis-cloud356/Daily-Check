@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Check</title>
+
+<link rel="stylesheet" href="style.home.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Daily Check</h1>
+
+<button onclick="cadastro.classList.remove('oculto')">
+Adicionar Tarefa
+</button>
+
+</header>
+
+
+<main></main>
+
+
+
+<div id="cadastro" class="modal oculto">
+
+<div class="janela">
+
+<h2>Adicionar Tarefa</h2>
+
+<form id="formCad">
+
+<label>Nome da Tarefa</label>
+<input type="text" id="nome" required>
+
+
+<label>Data de Inicio</label>
+<input type="text" id="data_inicio">
+
+<label>Data de Fim</label>
+<input type="text" id="data_fim">
+
+<label>Descricao</label>
+<textarea id="descricao" required></textarea>
+
+
+<br><br>
+
+<button type="reset" onclick="cadastro.classList.add('oculto')">
+Cancelar
+</button>
+
+<button type="submit">
+Salvar
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<div id="detalhes" class="modal oculto">
+
+<div class="janela">
+
+<h2 id="tituloTarefa"></h2>
+
+
+<p><b>Nome</b></p>
+<input type="text" id="nomeEdit">
+<p><b>Data de Inicio </b></p>
+<input type="text" id="dia_inicioEdit">
+<p><b>Data de Fim</b></p>
+<input type="text" id="dia_fimEdit">
+<p><b>Descricao</b></p>
+<input type="text" id="descricaoEdit">
+</select>
+<br><br>
+
+<button onclick="salvarTarefa()">Salvar</button>
+
+<button onclick="excluirTarefaAtual()">Excluir</button>
+
+<button onclick="detalhes.classList.add('oculto')">
+Fechar
+</button>
+
+</div>
+
+</div>
+
+<button class="button-temp"><a href = "temperatura.html">Temperatura</a></button>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

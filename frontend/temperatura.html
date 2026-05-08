@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.temperatura.css">
+</head>
+
+<body>
+    <div class="caixa-maior">
+        <input class="input-cidade" placeholder="Digite o nome da Cidade">
+        <button class="botao-busca" onclick="cliqueinoBotao()">
+            <img class="img-busca" alt="busca" src="https://cdn-icons-png.flaticon.com/512/51/51658.png">
+        </button>
+        <div class="caixa-media">
+            <h2 class="cidade">Tempo em São Paulo</h2>
+            <p class="temp">21°C</p>
+
+            <div class="caixa-menor">
+                <img class="img-previsao" alt="icone-info-tempo" src="https://cdn-icons-png.flaticon.com/512/4804/4804210.png">
+                <p class="texto-previsao">Nublado</p>
+            </div>
+            <p class="umidade">Umidade: 70%</p>
+        </div>
+    </div>
+    <button class="button-home"><a href="home.html">Voltar para o home</a></button>
+
+    <script src = "script.temperatura.js"></script>
+</body>
+
+</html>
